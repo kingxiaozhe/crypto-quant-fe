@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 强制调试样式：确保即使 Tailwind 失效，也能看到内容 */
+body {
+  background-color: #0f172a !important; /* Slate-900 */
+  color: #e2e8f0 !important; /* Slate-200 */
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
